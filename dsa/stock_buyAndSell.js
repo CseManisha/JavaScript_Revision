@@ -23,4 +23,4 @@ function maximumProfit(prices){
     }
     return maxProfit;
 }
-console.log(maximumProfit([7,1,5,3,6,4]));
+console.log("maximum profit ",maximumProfit([7,1,5,3,6,4]));
